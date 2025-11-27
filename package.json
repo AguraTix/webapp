@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build:prod": "NODE_ENV=production tsc -b && vite build",
-    "build": "tsc --noEmit false && vite build",
+    "dev": "node init && vite",
+    "build:prod": "node init && NODE_ENV=production tsc -b && vite build",
+    "build": "node init && tsc --noEmit false && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "clean:console": "node scripts/remove-console.js"
